@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 interface HeaderProps {
@@ -10,7 +9,7 @@ const Header: React.FC<HeaderProps> = ({ onBuyTicketsClick }) => {
     <header className="bg-base-100/80 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
       <nav className="container mx-auto px-6 py-4 flex justify-between items-center">
         <div className="text-2xl font-bold text-primary">
-          Rifa Pro
+          RIFAR
         </div>
         <div className="hidden md:flex items-center space-x-8">
           <a href="#inicio" className="text-text-primary font-medium hover:text-primary transition duration-300">Início</a>

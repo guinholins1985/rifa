@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Painel Administrativo - Rifa Pro</title>
+    <title>RIFAR - Sua Chance de Ganhar!</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -15,6 +15,11 @@
               'primary-focus': '#5B21B6',
               'secondary': '#10B981',
               'accent': '#F59E0B',
+              'neutral': '#1F2937',
+
+              'base-100': '#FFFFFF',
+              'base-200': '#F9FAFB',
+              'base-300': '#F3F4F6',
               
               'sidebar-bg': '#1F2937',
               'sidebar-text': '#D1D5DB',
@@ -26,6 +31,7 @@
               
               'text-primary': '#111827',
               'text-secondary': '#6B7280',
+              'text-on-dark': '#FFFFFF',
             },
             keyframes: {
               'fade-in': {
@@ -50,7 +56,7 @@
       }
     </script>
   </head>
-  <body class="bg-content-bg">
+  <body class="bg-base-100 text-text-primary">
     <div id="root"></div>
     <script type="module" src="/index.tsx"></script>
   </body>
