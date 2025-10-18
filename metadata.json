@@ -1,0 +1,5 @@
+{
+  "name": "Rifa Pro - Painel Administrativo",
+  "description": "Um painel administrativo profissional para criar e gerenciar campanhas de rifas. Inclui um dashboard com estatísticas, gerenciamento de rifas, e uma interface limpa e moderna. Construído com React, TypeScript, e Tailwind CSS.",
+  "requestFramePermissions": []
+}
